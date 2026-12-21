@@ -58,9 +58,15 @@ Jede ausgelieferte Version ist ein **GitHub-Release** mit einem Tag (z. B. `v1.5
 ## Support & Kontakt
 
 Fragen, Fehler oder Verbesserungsvorschläge bitte als **[Issue](https://github.com/atamya-gmbh/Academy/issues)** in diesem Repository anlegen.
+Sicherheitslücken bitte **nicht** als Issue melden, sondern wie in **[SECURITY.md](SECURITY.md)** beschrieben.
 
 **ATAMYA GmbH** – Product Cloud Unit
 
 ---
 
-© ATAMYA GmbH. Alle Rechte vorbehalten.
+## Lizenz
+
+Lizenziert unter der **[Apache License 2.0](LICENSE)**, Hinweise siehe **[NOTICE](NOTICE)**.
+Die mitgelieferten Laufzeiten in `runtime/` (Python, openpyxl, et_xmlfile) stehen unter ihren eigenen Lizenzen.
+
+© 2026 ATAMYA GmbH
