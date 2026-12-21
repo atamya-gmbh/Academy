@@ -1,0 +1,14 @@
+* Zielsystem und Basisinformation *
+
+Url: <Url des Zielsystems eintragen, z. B. https://<name>.atamya.cloud/>
+API-Key: <API-Key des Zielsystems eintragen>
+
+* Domains: je Domain eine Zeile "Domain: <Name>[, <Datendatei>]" - ohne Datendatei nimmt der Installer *
+* die neueste passende Datei aus Data_Object, z. B. "Domain: tools, DataObjects_tools_no_ref_2026-07-23.xlsx" *
+Domain: tools, DataObjects_tools_no_ref_2026-07-23.xlsx
+
+* Rolle des API-Keys im Zielsystem (erhält Schreibrechte in den importierten Domains) *
+Installer-Rolle: admin
+
+* Pfad zu den Basisdaten (absolut oder relativ zu dieser Datei) *
+* Basisdaten: <Pfad>  – nur nötig, wenn 'Academy Master - Basisdaten' nicht neben oder über dem Installer-Ordner liegt (Windows z. B. C:\ATAMYA\..., Mac z. B. /Users/<name>/ATAMYA/...) *

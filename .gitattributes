@@ -1,0 +1,20 @@
+# Zeilenenden festlegen, damit die Startdateien auf Windows und Mac laufen
+*.bat       text eol=crlf
+*.txt       text eol=crlf
+*.command   text eol=lf
+*.sh        text eol=lf
+*.py        text eol=lf
+*.md        text
+*.bpmn      text
+
+# Binärdateien nie verändern
+*.xlsx binary
+*.pdf  binary
+*.zip  binary
+*.gz   binary
+*.whl  binary
+*.jpg  binary
+*.jpeg binary
+*.png  binary
+*.gif  binary
+*._pth binary
